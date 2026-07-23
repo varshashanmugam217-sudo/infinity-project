@@ -1,0 +1,6 @@
+{
+  "name": "Automated Programming Question Generation using AI",
+  "description": "An AI-powered platform for generating, managing, and analyzing programming questions, code solutions, test cases, and company-wise distributions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
